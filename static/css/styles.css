@@ -2850,4 +2850,49 @@ body > nav.main-nav a:hover {
 
 
 
+/* ================================
+   PRAAZ BROKERAGE OFFER
+================================ */
+
+.brokerage-offer-section {
+    width: 100%;
+    padding: 50px 20px;
+    background: linear-gradient(135deg, #f4f8ff, #ffffff);
+}
+
+.brokerage-offer-container {
+    max-width: 1250px;
+    margin: 0 auto;
+    overflow: hidden;
+    border-radius: 22px;
+    box-shadow: 0 15px 40px rgba(10, 47, 196, 0.16);
+}
+
+.brokerage-offer-link {
+    display: block;
+    text-decoration: none;
+}
+
+.brokerage-offer-image {
+    display: block;
+    width: 100%;
+    height: auto;
+    transition: transform 0.4s ease;
+}
+
+.brokerage-offer-container:hover .brokerage-offer-image {
+    transform: scale(1.015);
+}
+
+/* Mobile responsive */
+@media (max-width: 768px) {
+    .brokerage-offer-section {
+        padding: 25px 12px;
+    }
+
+    .brokerage-offer-container {
+        border-radius: 12px;
+    }
+}
+
 
