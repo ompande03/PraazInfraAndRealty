@@ -18,19 +18,18 @@ if not SECRET_KEY:
 DEBUG = os.environ.get("DEBUG", "True").lower() == "true"
 
 ALLOWED_HOSTS = [
-    host.strip()
-    for host in os.environ.get(
-        "ALLOWED_HOSTS", "127.0.0.1,localhost"
-    ).split(",")
-    if host.strip()
+    'praazinfraandrealty.com',
+    'www.praazinfraandrealty.com',
+    'praazinfraandrealty.onrender.com',
+    'localhost',
+    '127.0.0.1',
 ]
 
 CSRF_TRUSTED_ORIGINS = [
-    origin.strip()
-    for origin in os.environ.get("CSRF_TRUSTED_ORIGINS", "").split(",")
-    if origin.strip()
+    'https://praazinfraandrealty.com',
+    'https://www.praazinfraandrealty.com',
+    'https://praazinfraandrealty.onrender.com',
 ]
-
 # Applications
 INSTALLED_APPS = [
     "django.contrib.admin",
